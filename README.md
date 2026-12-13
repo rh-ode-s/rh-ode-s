@@ -2,7 +2,6 @@
 
 Princeton '27. Interested in the future of dispersing information and entertainment.
 
-I study public policy at Princeton and build software on the side: consumer apps, AI tools and games.
 
 ## Things I've built
 
@@ -16,11 +15,10 @@ I study public policy at Princeton and build software on the side: consumer apps
 
 ## Also
 
-- Editorial and web work for the Princeton Magazine of World Affairs
+- Built and maintain the website for the [Princeton Magazine of World Affairs](https://princetonworldaffairs.org/)
 - Game experiments, including narrative engines and map games
 
 Most of my repos are private. Happy to walk through any of them.
-
 
 
 
