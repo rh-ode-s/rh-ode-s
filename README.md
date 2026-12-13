@@ -19,17 +19,3 @@ Princeton '27. Interested in the future of dispersing information and entertainm
 - Game experiments, including narrative engines and map games
 
 Most of my repos are private. Happy to walk through any of them.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
